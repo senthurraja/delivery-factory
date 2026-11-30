@@ -12,6 +12,12 @@ The fictional Noticeboard trial exposed a particularly easy mistake to make. The
 
 *The top panel illustrates the live agent trial. The lower panel traces the separate automated verification through a fresh clone of the delivered revision.*
 
+## What is a software factory?
+
+A software factory is a repeatable workflow for taking a change from a ticket to a reviewable delivery. It defines who owns each part of the work, which checks must run, and what evidence the reviewer receives. Each project can bring its own tools and still use the same workflow.
+
+In this project, the factory turns a ticket into separate briefs for backend, frontend and test work, all based on the same acceptance criteria. It runs the project's checks and records the result alongside the Git revision and a fingerprint of the files tested. The reviewer can rerun the checks from a clean checkout and verify that the evidence applies to the delivered change.
+
 ## Problems solved
 
 The factory makes four parts of the handoff explicit, from who owns the work to how a reviewer can check it in a different checkout.
